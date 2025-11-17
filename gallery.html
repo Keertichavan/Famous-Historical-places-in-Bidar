@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Explore Bidar</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; }
+    header { text-align:center; padding:15px; background:#007BFF; color:#fff; }
+    header nav ul { list-style:none; display:flex; justify-content:center; gap:20px; padding:0; margin:0; }
+    header nav a { color:#fff; text-decoration:none; font-weight:bold; }
+
+    h1,h2 { margin:0; padding:10px 0; }
+
+    .gallery-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .gallery-card {
+      position: relative;
+      overflow: hidden;
+      border-radius:10px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.15);
+      cursor: pointer;
+      transition: transform 0.3s;
+      background:#fff;
+    }
+    .gallery-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display:block;
+      transition: transform 0.3s;
+    }
+    .gallery-card:hover img { transform: scale(1.1); }
+    .gallery-info {
+      padding: 10px;
+      text-align:center;
+    }
+    .gallery-info h3 { margin:5px 0; font-size:16px; }
+    .gallery-info p { font-size:14px; margin:5px 0; }
+
+    /* Lightbox Styles */
+    .lightbox {
+      display:none;
+      position:fixed;
+      z-index:1000;
+      top:0; left:0;
+      width:100%; height:100%;
+      background:rgba(0,0,0,0.9);
+      justify-content:center;
+      align-items:center;
+    }
+    .lightbox img {
+      max-width:90%;
+      max-height:90%;
+      border-radius:10px;
+    }
+    .lightbox:target { display:flex; }
+
+    footer { text-align:center; padding:20px; background:#f5f5f5; margin-top:20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Explore Bidar Gallery</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="gallery-container">
+
+    <!-- All 15+ Gallery Cards -->
+    <div class="gallery-card">
+      <a href="#img1"><img src="bidar-fort.jpg" alt="Bidar Fort"></a>
+      <div class="gallery-info">
+        <h3>Bidar Fort</h3>
+        <p>Massive fort with intricate architecture and history.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img2"><img src="Rangeen-Mahal.jpg" alt="Rangeen Mahal"></a>
+      <div class="gallery-info">
+        <h3>Rangeen Mahal</h3>
+        <p>Palace of Colors with beautiful Indo-Islamic designs.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img3"><img src="Barid_Shahi_Tombs.jpg" alt="Barid Shahi Palace"></a>
+      <div class="gallery-info">
+        <h3>Barid Shahi Palace</h3>
+        <p>Persian-style palace with royal chambers.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img4"><img src="chaukhandi.jpeg" alt="Chaukhandi"></a>
+      <div class="gallery-info">
+        <h3>Chaukhandi</h3>
+        <p>Exquisite tomb showcasing Indo-Islamic architecture.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img5"><img src="bahmani-tombs.jpeg" alt="Bahmani Tombs"></a>
+      <div class="gallery-info">
+        <h3>Bahmani Tombs</h3>
+        <p>Royal tombs with beautiful arches and Persian designs.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img6"><img src="solah-khamba.jpeg" alt="Solah Khamba Mosque"></a>
+      <div class="gallery-info">
+        <h3>Solah Khamba Mosque</h3>
+        <p>16-pillared mosque with historical significance.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img7"><img src="rang-mahal-tomb.jpg" alt="Rang Mahal Tomb"></a>
+      <div class="gallery-info">
+        <h3>Rang Mahal Tomb</h3>
+        <p>Known for colorful decorations and detailed carvings.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img8"><img src="nanak-jhira.jpeg" alt="Gurudwara Nanak Jhira Sahib"></a>
+      <div class="gallery-info">
+        <h3>Gurudwara Nanak Jhira Sahib</h3>
+        <p>Peaceful Gurudwara with a freshwater spring.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img9"><img src="bahmani-walls.jpeg" alt="Bahmani Fortification Walls"></a>
+      <div class="gallery-info">
+        <h3>Bahmani Fortification Walls</h3>
+        <p>Remnants of original Bahmani fort walls.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img10"><img src="rangin-pavilion.jpeg" alt="Rangin Pavilion"></a>
+      <div class="gallery-info">
+        <h3>Rangin Pavilion</h3>
+        <p>Colorful pavilion showcasing medieval decorative art.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img11"><img src="Tarkash Mahal.jpeg" alt="Tarkash Mahal"></a>
+      <div class="gallery-info">
+        <h3>Tarkash Mahal</h3>
+        <p>Palace inside Bidar Fort, built for a Turkish queen.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img12"><img src="Gagan Mahal.jpg" alt="Gagan Mahal"></a>
+      <div class="gallery-info">
+        <h3>Gagan Mahal</h3>
+        <p>Heavenly Palace of Bahmani and Barid Shahi rulers.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img13"><img src="mahmud-gawan-madarsa.jpeg" alt="Madarsa of Mahmud Gawan"></a>
+      <div class="gallery-info">
+        <h3>Madarsa of Mahmud Gawan</h3>
+        <p>15th-century Islamic college with intricate tile work.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img14"><img src="papnash.jpeg" alt="Papnash Shiva Temple"></a>
+      <div class="gallery-info">
+        <h3>Papnash Shiva Temple</h3>
+        <p>Ancient temple dedicated to Lord Shiva with serene surroundings.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <a href="#img15"><img src="narasimha-jhira.jpeg" alt="Narasimha Jhira Cave Temple"></a>
+      <div class="gallery-info">
+        <h3>Narasimha Jhira Cave Temple</h3>
+        <p>Cave temple partly submerged in water, dedicated to Lord Narasimha.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Lightbox Sections -->
+  <div id="img1" class="lightbox"><a href="#_"><img src="bidar-fort.jpg" alt="Bidar Fort"></a></div>
+  <div id="img2" class="lightbox"><a href="#_"><img src="Rangeen_Mahal.jpg" alt="Rangeen Mahal"></a></div>
+  <div id="img3" class="lightbox"><a href="#_"><img src="Barid_Shahi_Tombs.jpg" alt="Barid Shahi Palace"></a></div>
+  <div id="img4" class="lightbox"><a href="#_"><img src="chaukhandi.jpeg" alt="Chaukhandi"></a></div>
+  <div id="img5" class="lightbox"><a href="#_"><img src="bahmani-tombs.jpeg" alt="Bahmani Tombs"></a></div>
+  <div id="img6" class="lightbox"><a href="#_"><img src="solah-khamba.jpeg" alt="Solah Khamba Mosque"></a></div>
+  <div id="img7" class="lightbox"><a href="#_"><img src="rang-mahal-tomb.jpg" alt="Rang Mahal Tomb"></a></div>
+  <div id="img8" class="lightbox"><a href="#_"><img src="nanak-jhira.jpeg" alt="Gurudwara Nanak Jhira Sahib"></a></div>
+  <div id="img9" class="lightbox"><a href="#_"><img src="bahmani-walls.jpeg" alt="Bahmani Fortification Walls"></a></div>
+  <div id="img10" class="lightbox"><a href="#_"><img src="rangin-pavilion.jpeg" alt="Rangin Pavilion"></a></div>
+  <div id="img11" class="lightbox"><a href="#_"><img src="Tarkash Mahal.jpeg" alt="Tarkash Mahal"></a></div>
+  <div id="img12" class="lightbox"><a href="#_"><img src="Gagan Mahal.jpg" alt="Gagan Mahal"></a></div>
+  <div id="img13" class="lightbox"><a href="#_"><img src="mahmud-gawan-madarsa.jpeg" alt="Madarsa of Mahmud Gawan"></a></div>
+  <div id="img14" class="lightbox"><a href="#_"><img src="papnash.jpeg" alt="Papnash Shiva Temple"></a></div>
+  <div id="img15" class="lightbox"><a href="#_"><img src="narasimha-jhira.jpeg" alt="Narasimha Jhira Cave Temple"></a></div>
+
+  <footer>
+    <p>&copy; 2025 Explore Bidar. All rights reserved.</p>
+  </footer>
+</body>
+</html>

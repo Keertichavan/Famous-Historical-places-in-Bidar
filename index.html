@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Bidar</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Hero Section */
+    .hero-banner {
+      background: url('bidar-fort.jpg') center/cover no-repeat;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+    .hero-banner::after {
+      content: "";
+      position: absolute;
+      top:0; left:0; right:0; bottom:0;
+      background: rgba(0,0,0,0.5);
+    }
+    .hero-text {
+      position: relative;
+      z-index: 1;
+    }
+  .hero-text h2 {
+  font-weight: 700;
+  background: linear-gradient(90deg, #ff007f, #ff7f00, #fff700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+    /* Intro Section */
+    .intro { max-width: 900px; margin: 30px auto; padding: 0 15px; text-align: center; }
+    .intro h2 { font-size: 28px; margin-bottom: 10px; }
+    .intro p { font-size: 16px; line-height: 1.6; }
+
+    /* Gallery Section */
+    .gallery-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .gallery-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      background: #fff;
+    }
+    .gallery-card:hover { transform: scale(1.05); }
+    .gallery-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+    .gallery-info {
+      padding: 15px;
+    }
+    .gallery-info h3 { margin: 0 0 10px; font-size: 18px; }
+    .gallery-info p { font-size: 14px; margin-bottom: 10px; }
+    .gallery-info .btn { display: inline-block; }
+
+    /* Footer */
+    footer { text-align: center; padding: 20px 0; background: #f5f5f5; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Explore Bidar</h1>
+    <nav>
+      <ul style="display:flex; justify-content:center; gap:20px; list-style:none; padding:10px 0;">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero-banner">
+    <div class="hero-text">
+      <h2>Discover Bidar's Historical Wonders</h2>
+      <p>From majestic forts to beautiful palaces, Bidar is a treasure trove of heritage.</p>
+      <a href="#places" class="btn">Explore Places</a>
+    </div>
+  </section>
+
+  <!-- Intro Section -->
+  <section class="intro">
+    <h2>Why Visit Bidar?</h2>
+    <p>Bidar offers rich history, stunning architecture, and cultural experiences. Explore forts, palaces, tombs, and mosques that reflect the grandeur of medieval India.</p>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="places" id="places">
+    <h2 style="text-align:center; margin-bottom:20px;">Famous Historical Places in Bidar</h2>
+    <div class="gallery-container">
+
+      <!-- 1. Bidar Fort -->
+      <div class="gallery-card">
+        <img src="bidar-fort.jpg" alt="Bidar Fort">
+        <div class="gallery-info">
+          <h3>Bidar Fort</h3>
+          <p>The iconic fort with massive walls, gates, and intricate architecture.</p>
+          <a href="bidar-fort.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 2. Rangeen Mahal -->
+      <div class="gallery-card">
+        <img src="Rangeen_Mahal.jpg" alt="Rangeen Mahal">
+        <div class="gallery-info">
+          <h3>Rangeen Mahal</h3>
+          <p>Famous as the “Palace of Colors,” known for painted ceilings and Indo-Islamic design.</p>
+          <a href="Rangeen Mahal.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 3. Barid Shahi Palace -->
+      <div class="gallery-card">
+        <img src="Barid_Shahi_Tombs.jpg" alt="Barid Shahi Palace">
+        <div class="gallery-info">
+          <h3>Barid Shahi Palace</h3>
+          <p>A stunning palace built during the Barid Shahi dynasty with Persian-style architecture.</p>
+          <a href="Barid-Shahi_Tombs.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 4. Chaukhandi -->
+      <div class="gallery-card">
+        <img src="chaukhandi.jpeg" alt="Chaukhandi">
+        <div class="gallery-info">
+          <h3>Chaukhandi</h3>
+          <p>A unique tomb showcasing exquisite Indo-Islamic architecture.</p>
+          <a href="chaukhandi.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 5. Bahmani Tombs -->
+      <div class="gallery-card">
+        <img src="bahmani-tombs.jpeg" alt="Bahmani Tombs">
+        <div class="gallery-info">
+          <h3>Bahmani Tombs</h3>
+          <p>The royal tombs of the Bahmani dynasty with beautiful arches and carvings.</p>
+          <a href="bahmani-toms.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 6. Solah Khamba Mosque -->
+      <div class="gallery-card">
+        <img src="solah-khamba.jpeg" alt="Solah Khamba Mosque">
+        <div class="gallery-info">
+          <h3>Solah Khamba Mosque</h3>
+          <p>A historical mosque known for its sixteen-pillared hall and intricate designs.</p>
+          <a href="solah-khamba.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 7. Rang Mahal Tomb -->
+      <div class="gallery-card">
+        <img src="rang-mahal-tomb.jpg" alt="Rang Mahal Tomb">
+        <div class="gallery-info">
+          <h3>Rang Mahal Tomb</h3>
+          <p>A beautiful tomb known for colorful decorations and detailed carvings.</p>
+          <a href="rang-mahal-tomb.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 8. Gurudwara Nanak Jhira Sahib -->
+      <div class="gallery-card">
+        <img src="nanak-jhira.jpeg" alt="Gurudwara Nanak Jhira Sahib">
+        <div class="gallery-info">
+          <h3>Gurudwara Nanak Jhira Sahib</h3>
+          <p>A peaceful Gurudwara built around a freshwater spring, reflecting Sikh heritage.</p>
+          <a href="nanak-jhira.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 9. Bahmani Fortification Walls -->
+      <div class="gallery-card">
+        <img src="bahmani-walls.jpeg" alt="Bahmani Fortification Walls">
+        <div class="gallery-info">
+          <h3>Bahmani Fortification Walls</h3>
+          <p>Remnants of the original fortification walls of the Bahmani dynasty era.</p>
+          <a href="bahmani-toms.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 10. Rangin Pavilion -->
+      <div class="gallery-card">
+        <img src="rangin-pavilion.jpeg" alt="Rangin Pavilion">
+        <div class="gallery-info">
+          <h3>Rangin Pavilion</h3>
+          <p>A colorful pavilion inside the fort, showcasing medieval decorative art.</p>
+          <a href="rangin-pavilion.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 11. Tarkash Mahal -->
+      <div class="gallery-card">
+        <img src="Tarkash Mahal.jpeg" alt="Tarkash Mahal">
+        <div class="gallery-info">
+          <h3>Tarkash Mahal</h3>
+          <p>Believed to be built for a Turkish queen, the palace features elegant balconies and Indo-Islamic style.</p>
+          <a href="Tarkash Mahal.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 12. Gagan Mahal -->
+      <div class="gallery-card">
+        <img src="Gagan Mahal.jpg" alt="Gagan Mahal">
+        <div class="gallery-info">
+          <h3>Gagan Mahal</h3>
+          <p>Known as the “Heavenly Palace,” it was the residence of Bahmani and Barid Shahi rulers.</p>
+          <a href="Gagan Mahal.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 13. Madarsa of Mahmud Gawan -->
+      <div class="gallery-card">
+        <img src="mahmud-gawan-madarsa.jpeg" alt="Madarsa of Mahmud Gawan">
+        <div class="gallery-info">
+          <h3>Madarsa of Mahmud Gawan</h3>
+          <p>15th-century Islamic college built by Persian scholar Mahmud Gawan, a center of learning with intricate tile work.</p>
+          <a href="Madarsa of Mahmud Gawan.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 14. Papnash Shiva Temple -->
+      <div class="gallery-card">
+        <img src="papnash.jpeg" alt="Papnash Shiva Temple">
+        <div class="gallery-info">
+          <h3>Papnash Shiva Temple</h3>
+          <p>An ancient temple dedicated to Lord Shiva, featuring a ritual tank and serene surroundings.</p>
+          <a href="Papnash Shiva.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- 15. Narasimha Jhira Cave Temple -->
+      <div class="gallery-card">
+        <img src="narasimha-jhira.jpeg" alt="Narasimha Jhira Cave Temple">
+        <div class="gallery-info">
+          <h3>Narasimha Jhira Cave Temple</h3>
+          <p>A sacred cave temple partly submerged in water. Devotees walk through a stream to reach the sanctum.</p>
+          <a href="Narasimha Jhir.html" class="btn">Learn More</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <footer>
+    <p>&copy; 2025 Explore Bidar. All rights reserved.</p>
+  </footer>
+</body>
+</html>   
+
+
+

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Bidar | Explore Bidar</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    html {
+      scroll-behavior: smooth; /* Enables smooth scrolling */
+    }
+
+    /* Hero Section */
+    .hero-banner {
+      background: url('bidar-about.jpg') center/cover no-repeat;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+    .hero-banner::after {
+      content: "";
+      position: absolute;
+      top:0; left:0; right:0; bottom:0;
+      background: rgba(0,0,0,0.5);
+    }
+    .hero-text {
+      position: relative;
+      z-index: 1;
+    }
+    .hero-text h2 { font-size: 36px; margin-bottom: 10px; }
+    .hero-text p { font-size: 18px; margin-bottom: 20px; }
+
+    /* About Section */
+    .about-container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 15px;
+      line-height: 1.8;
+      font-size: 16px;
+    }
+    .about-container h2 { font-size: 28px; margin-bottom: 15px; text-align:center; }
+    .about-container p { margin-bottom: 15px; }
+
+    /* Small Gallery */
+    .small-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+    .gallery-card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+      text-decoration: none;
+      color: inherit;
+    }
+    .gallery-card:hover { transform: scale(1.05); }
+    .gallery-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      display: block;
+    }
+    .gallery-card h4 {
+      margin: 10px 0;
+      font-size: 16px;
+      color: #333;
+    }
+
+    /* View All Button */
+    .view-all {
+      display: block;
+      text-align: center;
+      margin: 20px auto 40px;
+    }
+    .view-all a {
+      display: inline-block;
+      text-decoration: none;
+      background: #007BFF;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      font-size: 16px;
+      transition: background 0.3s;
+      cursor: pointer;
+    }
+    .view-all a:hover { background: #0056b3; }
+
+    /* Back to Top Button */
+    #backToTop {
+      display: none; /* Hidden by default */
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 100;
+      font-size: 16px;
+      background: #007BFF;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    #backToTop:hover { background: #0056b3; }
+
+    /* Footer */
+    footer { text-align: center; padding: 20px 0; background: #f5f5f5; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Explore Bidar</h1>
+    <nav>
+      <ul style="display:flex; justify-content:center; gap:20px; list-style:none; padding:10px 0;">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero-banner" id="top">
+    <div class="hero-text">
+      <h2>About Bidar</h2>
+      <p>Discover the rich history, culture, and architectural wonders of Bidar.</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-container">
+    <h2>History & Heritage</h2>
+    <p>Bidar, located in the northern part of Karnataka, India, has a history spanning several centuries. It was a prominent center during the Bahmani Sultanate and later under the Barid Shahi dynasty. The city is renowned for its forts, palaces, tombs, and mosques that reflect a blend of Persian and Deccan architectural styles.</p>
+
+    <h2>Cultural Significance</h2>
+    <p>Bidar is also known for its vibrant culture and traditions. The city is famous for Bidriware, a unique metal handicraft that has been designated a Geographical Indication (GI) product. Festivals, local cuisine, and traditional music add to the city’s charm.</p>
+
+    <h2>Architectural Marvels</h2>
+    <p>The city is home to many architectural masterpieces such as Bidar Fort, Rangeen Mahal, Gagan Mahal, and the Madarsa of Mahmud Gawan. Intricate tile work, domes, arches, and ornate carvings make Bidar an architectural treasure trove.</p>
+
+    <h2>Why Visit?</h2>
+    <p>Visitors to Bidar can immerse themselves in history, explore stunning monuments, and experience the rich heritage and culture of the Deccan region. From majestic forts to serene temples and mosques, Bidar promises an unforgettable journey through time.</p>
+  </section>
+
+  <!-- Small Gallery with Links (All 15 places) -->
+  <section class="small-gallery" id="about-gallery">
+    <a href="bidar-fort.html" class="gallery-card"><img src="bidar-fort.jpg" alt="Bidar Fort"><h4>Bidar Fort</h4></a>
+    <a href="Rangeen Mahal.html" class="gallery-card"><img src="Rangeen_Mahal.jpg" alt="Rangeen Mahal"><h4>Rangeen Mahal</h4></a>
+    <a href="barid-shahi-palace.html" class="gallery-card"><img src="Barid_Shahi_Tombs.jpg" alt="Barid Shahi Palace"><h4>Barid Shahi Palace</h4></a>
+    <a href="chaukhandi.html" class="gallery-card"><img src="chaukhandi.jpeg" alt="Chaukhandi"><h4>Chaukhandi</h4></a>
+    <a href="bahmani-tombs.html" class="gallery-card"><img src="bahmani-tombs.jpeg" alt="Bahmani Tombs"><h4>Bahmani Tombs</h4></a>
+    <a href="solah-khamba.html" class="gallery-card"><img src="solah-khamba.jpeg" alt="Solah Khamba Mosque"><h4>Solah Khamba Mosque</h4></a>
+    <a href="rang-mahal-tomb.html" class="gallery-card"><img src="rang-mahal-tomb.jpg" alt="Rang Mahal Tomb"><h4>Rang Mahal Tomb</h4></a>
+    <a href="nanak-jhira.html" class="gallery-card"><img src="nanak-jhira.jpeg" alt="Gurudwara Nanak Jhira Sahib"><h4>Gurudwara Nanak Jhira Sahib</h4></a>
+    <a href="bahmani-toms.html" class="gallery-card"><img src="bahmani-walls.jpeg" alt="Bahmani Fortification Walls"><h4>Bahmani Fortification Walls</h4></a>
+    <a href="rangin-pavilion.html" class="gallery-card"><img src="rangin-pavilion.jpeg" alt="Rangin Pavilion"><h4>Rangin Pavilion</h4></a>
+    <a href="Tarkash Mahal.html" class="gallery-card"><img src="Tarkash Mahal.jpeg" alt="Tarkash Mahal"><h4>Tarkash Mahal</h4></a>
+    <a href="Gagan Mahal.html" class="gallery-card"><img src="Gagan Mahal.jpg" alt="Gagan Mahal"><h4>Gagan Mahal</h4></a>
+    <a href="Madarsa of Mahmud Gawan.html" class="gallery-card"><img src="mahmud-gawan-madarsa.jpeg" alt="Madarsa of Mahmud Gawan"><h4>Madarsa of Mahmud Gawan</h4></a>
+    <a href="Papnash Shiva.html" class="gallery-card"><img src="papnash.jpeg" alt="Papnash Shiva Temple"><h4>Papnash Shiva Temple</h4></a>
+    <a href="Narasimha Jhir.html" class="gallery-card"><img src="narasimha-jhira.jpeg" alt="Narasimha Jhira Cave Temple"><h4>Narasimha Jhira Cave Temple</h4></a>
+  </section>
+
+  <!-- View All Places Button -->
+  <div class="view-all">
+    <a href="#about-gallery">View All Places</a>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" onclick="topFunction()">↑ Back to Top</button>
+
+  <footer>
+    <p>&copy; 2025 Explore Bidar. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Show the button when scrolling down
+    var backToTop = document.getElementById("backToTop");
+    window.onscroll = function() {
+      if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        backToTop.style.display = "block";
+      } else {
+        backToTop.style.display = "none";
+      }
+    };
+
+    // Scroll to top function
+    function topFunction() {
+      document.getElementById("top").scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
